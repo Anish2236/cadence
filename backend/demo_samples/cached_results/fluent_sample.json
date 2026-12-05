@@ -1,0 +1,1528 @@
+{
+  "id": "4d120ee3-f18e-440f-b8bb-a9c9d2e27748",
+  "mode": "HYBRID_ML",
+  "transcript": {
+    "text": "The quick brown fox jumps over the lazy dog. Speech fluency is an important aspect of communication that affects millions of people worldwide. Every day people practice speaking clearly and confidently to improve the ability to express themselves.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.18,
+        "end": 0.6
+      },
+      {
+        "word": "quick",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "word": "brown",
+        "start": 0.82,
+        "end": 1.3
+      },
+      {
+        "word": "fox",
+        "start": 1.3,
+        "end": 1.66
+      },
+      {
+        "word": "jumps",
+        "start": 1.66,
+        "end": 2.12
+      },
+      {
+        "word": "over",
+        "start": 2.12,
+        "end": 2.46
+      },
+      {
+        "word": "the",
+        "start": 2.46,
+        "end": 2.6
+      },
+      {
+        "word": "lazy",
+        "start": 2.6,
+        "end": 2.86
+      },
+      {
+        "word": "dog.",
+        "start": 2.86,
+        "end": 3.4
+      },
+      {
+        "word": "Speech",
+        "start": 4.0,
+        "end": 4.26
+      },
+      {
+        "word": "fluency",
+        "start": 4.26,
+        "end": 4.82
+      },
+      {
+        "word": "is",
+        "start": 4.82,
+        "end": 5.1
+      },
+      {
+        "word": "an",
+        "start": 5.1,
+        "end": 5.2
+      },
+      {
+        "word": "important",
+        "start": 5.2,
+        "end": 5.48
+      },
+      {
+        "word": "aspect",
+        "start": 5.48,
+        "end": 6.12
+      },
+      {
+        "word": "of",
+        "start": 6.12,
+        "end": 6.42
+      },
+      {
+        "word": "communication",
+        "start": 6.42,
+        "end": 6.76
+      },
+      {
+        "word": "that",
+        "start": 6.76,
+        "end": 7.44
+      },
+      {
+        "word": "affects",
+        "start": 7.44,
+        "end": 7.66
+      },
+      {
+        "word": "millions",
+        "start": 7.66,
+        "end": 8.02
+      },
+      {
+        "word": "of",
+        "start": 8.02,
+        "end": 8.3
+      },
+      {
+        "word": "people",
+        "start": 8.3,
+        "end": 8.5
+      },
+      {
+        "word": "worldwide.",
+        "start": 8.5,
+        "end": 9.02
+      },
+      {
+        "word": "Every",
+        "start": 9.96,
+        "end": 10.06
+      },
+      {
+        "word": "day",
+        "start": 10.06,
+        "end": 10.42
+      },
+      {
+        "word": "people",
+        "start": 10.42,
+        "end": 10.76
+      },
+      {
+        "word": "practice",
+        "start": 10.76,
+        "end": 11.18
+      },
+      {
+        "word": "speaking",
+        "start": 11.18,
+        "end": 11.62
+      },
+      {
+        "word": "clearly",
+        "start": 11.62,
+        "end": 12.14
+      },
+      {
+        "word": "and",
+        "start": 12.14,
+        "end": 12.48
+      },
+      {
+        "word": "confidently",
+        "start": 12.48,
+        "end": 13.02
+      },
+      {
+        "word": "to",
+        "start": 13.02,
+        "end": 13.38
+      },
+      {
+        "word": "improve",
+        "start": 13.38,
+        "end": 13.62
+      },
+      {
+        "word": "the",
+        "start": 13.62,
+        "end": 13.92
+      },
+      {
+        "word": "ability",
+        "start": 13.92,
+        "end": 14.36
+      },
+      {
+        "word": "to",
+        "start": 14.36,
+        "end": 14.66
+      },
+      {
+        "word": "express",
+        "start": 14.66,
+        "end": 15.02
+      },
+      {
+        "word": "themselves.",
+        "start": 15.02,
+        "end": 15.46
+      }
+    ]
+  },
+  "phonetic_transcript": {
+    "text": "the quick brown fox jumps over the lazy dog spech fluency is an important aspect of comunication that afects milions of people world wide every day people practise speaking clearly and confidently to improve the ability to expres themselves",
+    "characters": [
+      {
+        "char": "t",
+        "start": 0.54,
+        "end": 0.56
+      },
+      {
+        "char": "h",
+        "start": 0.56,
+        "end": 0.58
+      },
+      {
+        "char": "e",
+        "start": 0.6,
+        "end": 0.62
+      },
+      {
+        "char": "q",
+        "start": 0.72,
+        "end": 0.74
+      },
+      {
+        "char": "u",
+        "start": 0.74,
+        "end": 0.78
+      },
+      {
+        "char": "i",
+        "start": 0.82,
+        "end": 0.84
+      },
+      {
+        "char": "c",
+        "start": 0.84,
+        "end": 0.88
+      },
+      {
+        "char": "k",
+        "start": 0.9,
+        "end": 0.92
+      },
+      {
+        "char": "b",
+        "start": 1.14,
+        "end": 1.16
+      },
+      {
+        "char": "r",
+        "start": 1.2,
+        "end": 1.22
+      },
+      {
+        "char": "o",
+        "start": 1.32,
+        "end": 1.34
+      },
+      {
+        "char": "w",
+        "start": 1.34,
+        "end": 1.36
+      },
+      {
+        "char": "n",
+        "start": 1.38,
+        "end": 1.42
+      },
+      {
+        "char": "f",
+        "start": 1.58,
+        "end": 1.62
+      },
+      {
+        "char": "o",
+        "start": 1.74,
+        "end": 1.76
+      },
+      {
+        "char": "x",
+        "start": 1.8,
+        "end": 1.84
+      },
+      {
+        "char": "j",
+        "start": 2.04,
+        "end": 2.06
+      },
+      {
+        "char": "u",
+        "start": 2.12,
+        "end": 2.14
+      },
+      {
+        "char": "m",
+        "start": 2.14,
+        "end": 2.16
+      },
+      {
+        "char": "p",
+        "start": 2.18,
+        "end": 2.2
+      },
+      {
+        "char": "s",
+        "start": 2.24,
+        "end": 2.26
+      },
+      {
+        "char": "o",
+        "start": 2.36,
+        "end": 2.38
+      },
+      {
+        "char": "v",
+        "start": 2.4,
+        "end": 2.42
+      },
+      {
+        "char": "e",
+        "start": 2.44,
+        "end": 2.46
+      },
+      {
+        "char": "r",
+        "start": 2.46,
+        "end": 2.48
+      },
+      {
+        "char": "t",
+        "start": 2.56,
+        "end": 2.58
+      },
+      {
+        "char": "h",
+        "start": 2.58,
+        "end": 2.6
+      },
+      {
+        "char": "e",
+        "start": 2.62,
+        "end": 2.64
+      },
+      {
+        "char": "l",
+        "start": 2.7,
+        "end": 2.74
+      },
+      {
+        "char": "a",
+        "start": 2.8,
+        "end": 2.82
+      },
+      {
+        "char": "z",
+        "start": 2.88,
+        "end": 2.9
+      },
+      {
+        "char": "y",
+        "start": 3.0,
+        "end": 3.02
+      },
+      {
+        "char": "d",
+        "start": 3.12,
+        "end": 3.14
+      },
+      {
+        "char": "o",
+        "start": 3.34,
+        "end": 3.38
+      },
+      {
+        "char": "g",
+        "start": 3.42,
+        "end": 3.44
+      },
+      {
+        "char": "s",
+        "start": 4.1,
+        "end": 4.12
+      },
+      {
+        "char": "p",
+        "start": 4.18,
+        "end": 4.2
+      },
+      {
+        "char": "e",
+        "start": 4.22,
+        "end": 4.32
+      },
+      {
+        "char": "c",
+        "start": 4.34,
+        "end": 4.36
+      },
+      {
+        "char": "h",
+        "start": 4.38,
+        "end": 4.4
+      },
+      {
+        "char": "f",
+        "start": 4.48,
+        "end": 4.52
+      },
+      {
+        "char": "l",
+        "start": 4.54,
+        "end": 4.58
+      },
+      {
+        "char": "u",
+        "start": 4.62,
+        "end": 4.64
+      },
+      {
+        "char": "e",
+        "start": 4.68,
+        "end": 4.7
+      },
+      {
+        "char": "n",
+        "start": 4.7,
+        "end": 4.74
+      },
+      {
+        "char": "c",
+        "start": 4.78,
+        "end": 4.8
+      },
+      {
+        "char": "y",
+        "start": 4.9,
+        "end": 4.94
+      },
+      {
+        "char": "i",
+        "start": 5.08,
+        "end": 5.1
+      },
+      {
+        "char": "s",
+        "start": 5.1,
+        "end": 5.12
+      },
+      {
+        "char": "a",
+        "start": 5.18,
+        "end": 5.2
+      },
+      {
+        "char": "n",
+        "start": 5.2,
+        "end": 5.22
+      },
+      {
+        "char": "i",
+        "start": 5.28,
+        "end": 5.3
+      },
+      {
+        "char": "m",
+        "start": 5.3,
+        "end": 5.34
+      },
+      {
+        "char": "p",
+        "start": 5.4,
+        "end": 5.44
+      },
+      {
+        "char": "o",
+        "start": 5.52,
+        "end": 5.54
+      },
+      {
+        "char": "r",
+        "start": 5.54,
+        "end": 5.58
+      },
+      {
+        "char": "t",
+        "start": 5.6,
+        "end": 5.62
+      },
+      {
+        "char": "a",
+        "start": 5.66,
+        "end": 5.68
+      },
+      {
+        "char": "n",
+        "start": 5.68,
+        "end": 5.7
+      },
+      {
+        "char": "t",
+        "start": 5.72,
+        "end": 5.76
+      },
+      {
+        "char": "a",
+        "start": 5.94,
+        "end": 5.96
+      },
+      {
+        "char": "s",
+        "start": 5.98,
+        "end": 6.0
+      },
+      {
+        "char": "p",
+        "start": 6.08,
+        "end": 6.1
+      },
+      {
+        "char": "e",
+        "start": 6.16,
+        "end": 6.18
+      },
+      {
+        "char": "c",
+        "start": 6.2,
+        "end": 6.22
+      },
+      {
+        "char": "t",
+        "start": 6.24,
+        "end": 6.26
+      },
+      {
+        "char": "o",
+        "start": 6.38,
+        "end": 6.4
+      },
+      {
+        "char": "f",
+        "start": 6.4,
+        "end": 6.42
+      },
+      {
+        "char": "c",
+        "start": 6.54,
+        "end": 6.56
+      },
+      {
+        "char": "o",
+        "start": 6.6,
+        "end": 6.62
+      },
+      {
+        "char": "m",
+        "start": 6.62,
+        "end": 6.7
+      },
+      {
+        "char": "u",
+        "start": 6.74,
+        "end": 6.76
+      },
+      {
+        "char": "n",
+        "start": 6.78,
+        "end": 6.82
+      },
+      {
+        "char": "i",
+        "start": 6.84,
+        "end": 6.86
+      },
+      {
+        "char": "c",
+        "start": 6.9,
+        "end": 6.92
+      },
+      {
+        "char": "a",
+        "start": 7.0,
+        "end": 7.02
+      },
+      {
+        "char": "t",
+        "start": 7.08,
+        "end": 7.12
+      },
+      {
+        "char": "i",
+        "start": 7.12,
+        "end": 7.16
+      },
+      {
+        "char": "o",
+        "start": 7.18,
+        "end": 7.2
+      },
+      {
+        "char": "n",
+        "start": 7.2,
+        "end": 7.24
+      },
+      {
+        "char": "t",
+        "start": 7.34,
+        "end": 7.38
+      },
+      {
+        "char": "h",
+        "start": 7.38,
+        "end": 7.4
+      },
+      {
+        "char": "a",
+        "start": 7.42,
+        "end": 7.44
+      },
+      {
+        "char": "t",
+        "start": 7.44,
+        "end": 7.46
+      },
+      {
+        "char": "a",
+        "start": 7.52,
+        "end": 7.54
+      },
+      {
+        "char": "f",
+        "start": 7.54,
+        "end": 7.62
+      },
+      {
+        "char": "e",
+        "start": 7.66,
+        "end": 7.68
+      },
+      {
+        "char": "c",
+        "start": 7.68,
+        "end": 7.72
+      },
+      {
+        "char": "t",
+        "start": 7.72,
+        "end": 7.76
+      },
+      {
+        "char": "s",
+        "start": 7.76,
+        "end": 7.8
+      },
+      {
+        "char": "m",
+        "start": 7.88,
+        "end": 7.92
+      },
+      {
+        "char": "i",
+        "start": 7.96,
+        "end": 7.98
+      },
+      {
+        "char": "l",
+        "start": 7.98,
+        "end": 8.06
+      },
+      {
+        "char": "i",
+        "start": 8.08,
+        "end": 8.1
+      },
+      {
+        "char": "o",
+        "start": 8.12,
+        "end": 8.14
+      },
+      {
+        "char": "n",
+        "start": 8.14,
+        "end": 8.16
+      },
+      {
+        "char": "s",
+        "start": 8.2,
+        "end": 8.22
+      },
+      {
+        "char": "o",
+        "start": 8.28,
+        "end": 8.3
+      },
+      {
+        "char": "f",
+        "start": 8.3,
+        "end": 8.32
+      },
+      {
+        "char": "p",
+        "start": 8.42,
+        "end": 8.44
+      },
+      {
+        "char": "e",
+        "start": 8.46,
+        "end": 8.48
+      },
+      {
+        "char": "o",
+        "start": 8.52,
+        "end": 8.54
+      },
+      {
+        "char": "p",
+        "start": 8.56,
+        "end": 8.58
+      },
+      {
+        "char": "l",
+        "start": 8.62,
+        "end": 8.66
+      },
+      {
+        "char": "e",
+        "start": 8.66,
+        "end": 8.68
+      },
+      {
+        "char": "w",
+        "start": 8.78,
+        "end": 8.8
+      },
+      {
+        "char": "o",
+        "start": 8.86,
+        "end": 8.88
+      },
+      {
+        "char": "r",
+        "start": 8.88,
+        "end": 8.92
+      },
+      {
+        "char": "l",
+        "start": 8.94,
+        "end": 8.98
+      },
+      {
+        "char": "d",
+        "start": 9.02,
+        "end": 9.04
+      },
+      {
+        "char": "w",
+        "start": 9.12,
+        "end": 9.16
+      },
+      {
+        "char": "i",
+        "start": 9.3,
+        "end": 9.32
+      },
+      {
+        "char": "d",
+        "start": 9.34,
+        "end": 9.36
+      },
+      {
+        "char": "e",
+        "start": 9.38,
+        "end": 9.42
+      },
+      {
+        "char": "e",
+        "start": 10.04,
+        "end": 10.08
+      },
+      {
+        "char": "v",
+        "start": 10.08,
+        "end": 10.12
+      },
+      {
+        "char": "e",
+        "start": 10.14,
+        "end": 10.16
+      },
+      {
+        "char": "r",
+        "start": 10.16,
+        "end": 10.2
+      },
+      {
+        "char": "y",
+        "start": 10.22,
+        "end": 10.26
+      },
+      {
+        "char": "d",
+        "start": 10.32,
+        "end": 10.34
+      },
+      {
+        "char": "a",
+        "start": 10.42,
+        "end": 10.44
+      },
+      {
+        "char": "y",
+        "start": 10.44,
+        "end": 10.48
+      },
+      {
+        "char": "p",
+        "start": 10.64,
+        "end": 10.66
+      },
+      {
+        "char": "e",
+        "start": 10.68,
+        "end": 10.72
+      },
+      {
+        "char": "o",
+        "start": 10.76,
+        "end": 10.78
+      },
+      {
+        "char": "p",
+        "start": 10.8,
+        "end": 10.82
+      },
+      {
+        "char": "l",
+        "start": 10.86,
+        "end": 10.88
+      },
+      {
+        "char": "e",
+        "start": 10.9,
+        "end": 10.92
+      },
+      {
+        "char": "p",
+        "start": 11.0,
+        "end": 11.04
+      },
+      {
+        "char": "r",
+        "start": 11.04,
+        "end": 11.08
+      },
+      {
+        "char": "a",
+        "start": 11.14,
+        "end": 11.16
+      },
+      {
+        "char": "c",
+        "start": 11.16,
+        "end": 11.2
+      },
+      {
+        "char": "t",
+        "start": 11.22,
+        "end": 11.26
+      },
+      {
+        "char": "i",
+        "start": 11.28,
+        "end": 11.32
+      },
+      {
+        "char": "s",
+        "start": 11.34,
+        "end": 11.36
+      },
+      {
+        "char": "e",
+        "start": 11.38,
+        "end": 11.4
+      },
+      {
+        "char": "s",
+        "start": 11.46,
+        "end": 11.48
+      },
+      {
+        "char": "p",
+        "start": 11.52,
+        "end": 11.54
+      },
+      {
+        "char": "e",
+        "start": 11.56,
+        "end": 11.58
+      },
+      {
+        "char": "a",
+        "start": 11.62,
+        "end": 11.64
+      },
+      {
+        "char": "k",
+        "start": 11.64,
+        "end": 11.66
+      },
+      {
+        "char": "i",
+        "start": 11.72,
+        "end": 11.74
+      },
+      {
+        "char": "n",
+        "start": 11.74,
+        "end": 11.78
+      },
+      {
+        "char": "g",
+        "start": 11.78,
+        "end": 11.8
+      },
+      {
+        "char": "c",
+        "start": 11.92,
+        "end": 11.94
+      },
+      {
+        "char": "l",
+        "start": 11.96,
+        "end": 12.0
+      },
+      {
+        "char": "e",
+        "start": 12.04,
+        "end": 12.06
+      },
+      {
+        "char": "a",
+        "start": 12.08,
+        "end": 12.1
+      },
+      {
+        "char": "r",
+        "start": 12.1,
+        "end": 12.14
+      },
+      {
+        "char": "l",
+        "start": 12.22,
+        "end": 12.26
+      },
+      {
+        "char": "y",
+        "start": 12.28,
+        "end": 12.32
+      },
+      {
+        "char": "a",
+        "start": 12.46,
+        "end": 12.48
+      },
+      {
+        "char": "n",
+        "start": 12.48,
+        "end": 12.5
+      },
+      {
+        "char": "d",
+        "start": 12.5,
+        "end": 12.54
+      },
+      {
+        "char": "c",
+        "start": 12.6,
+        "end": 12.64
+      },
+      {
+        "char": "o",
+        "start": 12.72,
+        "end": 12.74
+      },
+      {
+        "char": "n",
+        "start": 12.74,
+        "end": 12.78
+      },
+      {
+        "char": "f",
+        "start": 12.82,
+        "end": 12.84
+      },
+      {
+        "char": "i",
+        "start": 12.88,
+        "end": 12.9
+      },
+      {
+        "char": "d",
+        "start": 12.92,
+        "end": 12.94
+      },
+      {
+        "char": "e",
+        "start": 12.96,
+        "end": 12.98
+      },
+      {
+        "char": "n",
+        "start": 12.98,
+        "end": 13.0
+      },
+      {
+        "char": "t",
+        "start": 13.02,
+        "end": 13.04
+      },
+      {
+        "char": "l",
+        "start": 13.1,
+        "end": 13.12
+      },
+      {
+        "char": "y",
+        "start": 13.16,
+        "end": 13.18
+      },
+      {
+        "char": "t",
+        "start": 13.32,
+        "end": 13.34
+      },
+      {
+        "char": "o",
+        "start": 13.38,
+        "end": 13.4
+      },
+      {
+        "char": "i",
+        "start": 13.5,
+        "end": 13.52
+      },
+      {
+        "char": "m",
+        "start": 13.52,
+        "end": 13.54
+      },
+      {
+        "char": "p",
+        "start": 13.6,
+        "end": 13.62
+      },
+      {
+        "char": "r",
+        "start": 13.64,
+        "end": 13.66
+      },
+      {
+        "char": "o",
+        "start": 13.72,
+        "end": 13.76
+      },
+      {
+        "char": "v",
+        "start": 13.76,
+        "end": 13.78
+      },
+      {
+        "char": "e",
+        "start": 13.78,
+        "end": 13.82
+      },
+      {
+        "char": "t",
+        "start": 13.86,
+        "end": 13.88
+      },
+      {
+        "char": "h",
+        "start": 13.88,
+        "end": 13.9
+      },
+      {
+        "char": "e",
+        "start": 13.92,
+        "end": 13.94
+      },
+      {
+        "char": "a",
+        "start": 14.0,
+        "end": 14.04
+      },
+      {
+        "char": "b",
+        "start": 14.08,
+        "end": 14.1
+      },
+      {
+        "char": "i",
+        "start": 14.14,
+        "end": 14.16
+      },
+      {
+        "char": "l",
+        "start": 14.18,
+        "end": 14.24
+      },
+      {
+        "char": "i",
+        "start": 14.26,
+        "end": 14.28
+      },
+      {
+        "char": "t",
+        "start": 14.32,
+        "end": 14.34
+      },
+      {
+        "char": "y",
+        "start": 14.4,
+        "end": 14.42
+      },
+      {
+        "char": "t",
+        "start": 14.58,
+        "end": 14.6
+      },
+      {
+        "char": "o",
+        "start": 14.64,
+        "end": 14.66
+      },
+      {
+        "char": "e",
+        "start": 14.78,
+        "end": 14.82
+      },
+      {
+        "char": "x",
+        "start": 14.82,
+        "end": 14.84
+      },
+      {
+        "char": "p",
+        "start": 14.98,
+        "end": 15.0
+      },
+      {
+        "char": "r",
+        "start": 15.02,
+        "end": 15.06
+      },
+      {
+        "char": "e",
+        "start": 15.08,
+        "end": 15.1
+      },
+      {
+        "char": "s",
+        "start": 15.1,
+        "end": 15.22
+      },
+      {
+        "char": "t",
+        "start": 15.28,
+        "end": 15.32
+      },
+      {
+        "char": "h",
+        "start": 15.32,
+        "end": 15.34
+      },
+      {
+        "char": "e",
+        "start": 15.36,
+        "end": 15.38
+      },
+      {
+        "char": "m",
+        "start": 15.4,
+        "end": 15.42
+      },
+      {
+        "char": "s",
+        "start": 15.5,
+        "end": 15.52
+      },
+      {
+        "char": "e",
+        "start": 15.64,
+        "end": 15.66
+      },
+      {
+        "char": "l",
+        "start": 15.66,
+        "end": 15.7
+      },
+      {
+        "char": "v",
+        "start": 15.74,
+        "end": 15.76
+      },
+      {
+        "char": "e",
+        "start": 15.76,
+        "end": 15.8
+      },
+      {
+        "char": "s",
+        "start": 15.8,
+        "end": 15.84
+      }
+    ]
+  },
+  "cloud_stt_transcript": {
+    "text": "The quick brown fox jumps over the lazy dog speech. Fluency is an important aspect of communication that affects millions of people worldwide every day. People practice speaking clearly and confidently to improve the ability to express themselves.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.4,
+        "end": 0.7
+      },
+      {
+        "word": "quick",
+        "start": 0.7,
+        "end": 0.8
+      },
+      {
+        "word": "brown",
+        "start": 0.8,
+        "end": 1.4
+      },
+      {
+        "word": "fox",
+        "start": 1.4,
+        "end": 1.9
+      },
+      {
+        "word": "jumps",
+        "start": 1.9,
+        "end": 2.2
+      },
+      {
+        "word": "over",
+        "start": 2.2,
+        "end": 2.4
+      },
+      {
+        "word": "the",
+        "start": 2.4,
+        "end": 2.6
+      },
+      {
+        "word": "lazy",
+        "start": 2.6,
+        "end": 3.0
+      },
+      {
+        "word": "dog",
+        "start": 3.0,
+        "end": 3.4
+      },
+      {
+        "word": "speech.",
+        "start": 3.4,
+        "end": 4.6
+      },
+      {
+        "word": "Fluency",
+        "start": 4.6,
+        "end": 4.7
+      },
+      {
+        "word": "is",
+        "start": 4.7,
+        "end": 5.0
+      },
+      {
+        "word": "an",
+        "start": 5.0,
+        "end": 5.5
+      },
+      {
+        "word": "important",
+        "start": 5.5,
+        "end": 5.6
+      },
+      {
+        "word": "aspect",
+        "start": 5.6,
+        "end": 6.1
+      },
+      {
+        "word": "of",
+        "start": 6.1,
+        "end": 6.3
+      },
+      {
+        "word": "communication",
+        "start": 6.3,
+        "end": 7.3
+      },
+      {
+        "word": "that",
+        "start": 7.3,
+        "end": 7.4
+      },
+      {
+        "word": "affects",
+        "start": 7.4,
+        "end": 7.8
+      },
+      {
+        "word": "millions",
+        "start": 7.8,
+        "end": 8.2
+      },
+      {
+        "word": "of",
+        "start": 8.2,
+        "end": 8.3
+      },
+      {
+        "word": "people",
+        "start": 8.3,
+        "end": 8.5
+      },
+      {
+        "word": "worldwide",
+        "start": 8.5,
+        "end": 9.0
+      },
+      {
+        "word": "every",
+        "start": 9.0,
+        "end": 10.3
+      },
+      {
+        "word": "day.",
+        "start": 10.3,
+        "end": 10.4
+      },
+      {
+        "word": "People",
+        "start": 10.4,
+        "end": 10.8
+      },
+      {
+        "word": "practice",
+        "start": 10.8,
+        "end": 11.3
+      },
+      {
+        "word": "speaking",
+        "start": 11.3,
+        "end": 11.7
+      },
+      {
+        "word": "clearly",
+        "start": 11.7,
+        "end": 12.1
+      },
+      {
+        "word": "and",
+        "start": 12.1,
+        "end": 12.7
+      },
+      {
+        "word": "confidently",
+        "start": 12.7,
+        "end": 13.0
+      },
+      {
+        "word": "to",
+        "start": 13.0,
+        "end": 13.4
+      },
+      {
+        "word": "improve",
+        "start": 13.4,
+        "end": 13.7
+      },
+      {
+        "word": "the",
+        "start": 13.7,
+        "end": 13.9
+      },
+      {
+        "word": "ability",
+        "start": 13.9,
+        "end": 14.4
+      },
+      {
+        "word": "to",
+        "start": 14.4,
+        "end": 14.6
+      },
+      {
+        "word": "express",
+        "start": 14.6,
+        "end": 15.1
+      },
+      {
+        "word": "themselves.",
+        "start": 15.1,
+        "end": 15.6
+      }
+    ]
+  },
+  "segments": [
+    {
+      "type": "silence",
+      "start_ms": 0,
+      "end_ms": 550
+    },
+    {
+      "type": "speech",
+      "start_ms": 550,
+      "end_ms": 900
+    },
+    {
+      "type": "silence",
+      "start_ms": 900,
+      "end_ms": 1150
+    },
+    {
+      "type": "speech",
+      "start_ms": 1150,
+      "end_ms": 3450
+    },
+    {
+      "type": "silence",
+      "start_ms": 3450,
+      "end_ms": 4019
+    },
+    {
+      "type": "speech",
+      "start_ms": 4019,
+      "end_ms": 6250
+    },
+    {
+      "type": "silence",
+      "start_ms": 6250,
+      "end_ms": 6350
+    },
+    {
+      "type": "speech",
+      "start_ms": 6350,
+      "end_ms": 6410
+    },
+    {
+      "type": "silence",
+      "start_ms": 6410,
+      "end_ms": 6530
+    },
+    {
+      "type": "speech",
+      "start_ms": 6530,
+      "end_ms": 9410
+    },
+    {
+      "type": "silence",
+      "start_ms": 9410,
+      "end_ms": 9960
+    },
+    {
+      "type": "speech",
+      "start_ms": 9960,
+      "end_ms": 10590
+    },
+    {
+      "type": "silence",
+      "start_ms": 10590,
+      "end_ms": 10690
+    },
+    {
+      "type": "speech",
+      "start_ms": 10690,
+      "end_ms": 15910
+    },
+    {
+      "type": "silence",
+      "start_ms": 15910,
+      "end_ms": 16169
+    }
+  ],
+  "events": [],
+  "metrics": {
+    "speaking_rate_syl_sec": 3.711,
+    "articulation_rate": 4.389,
+    "pace_variability": 0.859,
+    "total_disfluencies": 0,
+    "disfluencies_per_100_syllables": 0.0,
+    "total_syllables": 60,
+    "speech_duration_sec": 13.671,
+    "total_duration_sec": 16.169
+  },
+  "score": {
+    "value": 97.1,
+    "severity": "mild",
+    "breakdown": {
+      "blocks": 0.0,
+      "prolongations": 0.0,
+      "sound_reps": 0.0,
+      "word_reps": 0.0,
+      "fillers": 0.0,
+      "pace": 2.86
+    }
+  },
+  "latency": {
+    "preprocessing_ms": 83.2,
+    "whisper_ms": 3175.2,
+    "vad_ms": 1748.5,
+    "rules_ms": 65.7,
+    "scoring_ms": 1.1,
+    "total_ms": 13943.2,
+    "w2v_classifier_ms": 2342.7,
+    "w2v_phonetic_ms": 2395.4,
+    "cloud_stt_ms": 3696.9
+  },
+  "limitations": [
+    "Prototype heuristic thresholds \u2014 not clinically validated",
+    "Noise-sensitive: best results with clean, close-mic audio",
+    "English only",
+    "Not a medical diagnostic tool"
+  ],
+  "gcs_uri": null,
+  "created_at": "2026-03-01T07:32:03.741551"
+}
